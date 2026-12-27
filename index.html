@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Handikits</title>
-<meta name="claude:search" content="The Handikits website, a showcase of free tools built with AI. Six tools hang on a yellow workshop pegboard: an Android DJ app, two browser DJs, a wardrobe stylist, a self-check quiz and an explainer about AI agents. Visitors open a tool or send a message.">
-<meta name="description" content="Handikits is a small collection of free tools built with AI: automatic DJs, an outfit picker, a self-check quiz and a short explainer.">
+<meta name="claude:search" content="The Handikits website. A yellow workshop pegboard shows two projects built with AI: BPM.ai, an Android app that mixes music by itself, and a film and TV watchlist that visitors can search and filter. A contact form is at the end.">
+<meta name="description" content="Handikits is home to BPM.ai, an Android app that mixes your music by itself, and my film and TV watchlist. Both built with AI.">
 <meta name="theme-color" content="#ffc629">
 <link rel="canonical" href="https://handikits.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Handikits: free tools built with AI">
-<meta property="og:description" content="Automatic DJs, an outfit picker, a self-check quiz and more. All free.">
+<meta property="og:title" content="Handikits: things I've built with AI">
+<meta property="og:description" content="BPM.ai, an app that mixes your music by itself, and my film and TV watchlist.">
 <meta property="og:url" content="https://handikits.com/">
 <meta property="og:image" content="https://handikits.com/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -34,13 +34,13 @@ nav{display:flex;gap:4px}nav a{padding:12px 10px;font-weight:500;text-decoration
 
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 52px;align-items:center;padding-top:20px}
 .hero p{font-size:19px;margin:18px 0 26px}
-.board{background:radial-gradient(circle,#7d4a1c 0 3px,#0000 3.6px) 0 0/25px 25px,#c98a4b;border:12px solid #8f5522;border-radius:10px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px;padding:20px 12px;box-shadow:0 14px 0 #0002}
+.board{background:radial-gradient(circle,#7d4a1c 0 3px,#0000 3.6px) 0 0/25px 25px,#c98a4b;border:12px solid #8f5522;border-radius:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:36px 20px;box-shadow:0 14px 0 #0002}
 .board a{text-decoration:none;text-align:center;border-radius:8px;display:grid;justify-items:center;align-content:space-between;gap:8px}
-.board svg{width:100%;max-width:170px;filter:drop-shadow(6px 8px 0 #0004);transform-origin:50% 8%;transition:transform .25s}
+.board svg{width:100%;max-width:230px;filter:drop-shadow(6px 8px 0 #0004);transform-origin:50% 8%;transition:transform .25s}
 .board a:hover svg{transform:rotate(-4deg)}
 .board span{background:#fff;font-weight:500;font-size:15px;line-height:1.2;padding:6px 10px;border-radius:3px}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.board{padding:16px 4px;gap:14px 4px;border-width:8px}.board span{font-size:13px;padding:5px 6px}nav a:first-child{display:none}}
+@media(max-width:480px){.board{padding:16px 4px;gap:14px 4px;border-width:8px}.board span{font-size:13px;padding:5px 6px}header{flex-wrap:wrap;gap:4px 12px}nav{margin-left:-10px}}
 @media(prefers-reduced-motion:reduce){.board svg{transition:none}}
 
 .bpm{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 60px;align-items:center}
@@ -49,12 +49,19 @@ nav{display:flex;gap:4px}nav a{padding:12px 10px;font-weight:500;text-decoration
 .phones{display:flex;justify-content:center;gap:20px}.phones img{width:calc(50% - 10px);max-width:250px;height:auto;border-radius:22px;border:6px solid #4a4538;align-self:start}.phones img+img{margin-top:44px}
 @media(max-width:760px){.bpm{grid-template-columns:minmax(0,1fr)}}
 
-.tools{background:#fff}
-.tool{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) 190px;gap:12px 36px;align-items:start;padding:30px 0;border-bottom:2px solid var(--ink)}
-.tool:first-of-type{margin-top:26px;border-top:2px solid var(--ink)}
-.tool h3{font-size:24px;line-height:1.2;margin:0}.tool small{display:block;font-size:15px;margin-top:8px;color:#5c5546}
-.tool .btn{justify-content:center}.tool strong{padding-top:4px}
-@media(max-width:860px){.tool{grid-template-columns:minmax(0,1fr)}.tool .btn{justify-self:start}}
+.list{background:#7a1020;color:#fff}
+.list>p{margin-top:12px}
+.find{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px;align-items:end}.find label{flex:1 1 200px}
+.find input{font:16px/1.4 Rubik,sans-serif;min-height:48px;padding:10px 14px;border:0;border-radius:8px;width:100%;background:#fff;color:var(--ink)}.find select{border:0;color:var(--ink)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{font:500 16px/1.2 Rubik,sans-serif;min-height:48px;padding:10px 16px;border:2px solid #fff;border-radius:8px;background:none;color:#fff;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.list :focus-visible{outline-color:#fff}
+#count{font-size:15px;color:#f3cdd3;margin:0 0 16px}
+#films{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+#films li{background:#fff;color:var(--ink);border-radius:8px;padding:14px 16px}
+#films b{display:block;font-size:18px;line-height:1.25}#films span{display:block;font-size:15px;color:#5c5546;margin-top:4px}
+#films li.seen{background:#f7dfe2}
 
 .say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 60px}
 .say p{margin-top:16px}.say form{display:grid;gap:16px;background:#fff;padding:24px;border-radius:10px;box-shadow:0 10px 0 #0002}
@@ -68,22 +75,18 @@ footer{background:var(--red);color:#fff;padding:24px max(20px,calc((100vw - 1180
 <body>
 <header>
   <a class="logo" href="#top" id="top"><svg viewBox="0 0 64 56" aria-hidden="true"><path d="M23 14V9a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v5" fill="none" stroke="#1d1a14" stroke-width="5"/><rect x="7" y="13" width="50" height="38" rx="5" fill="#dc3522"/><path d="M7 28h50" stroke="#1d1a14" stroke-width="4"/><rect x="27" y="22" width="10" height="12" rx="2" fill="#fff"/></svg>Handikits</a>
-  <nav aria-label="Main"><a href="#bpm">BPM.ai</a><a href="#tools">Tools</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#bpm">BPM.ai</a><a href="#watchlist">Watchlist</a><a href="#contact">Contact</a></nav>
 </header>
 <main>
 <section class="band hero">
   <div>
-    <h1>Free tools, built with AI</h1>
-    <p>I build small tools for things I want to do, like mixing a party playlist or picking an outfit. You can use them too, and none of them cost anything.</p>
-    <a class="btn" href="#tools">See the tools</a>
+    <h1>Things I've built with AI</h1>
+    <p>BPM.ai is an app that mixes your music like a DJ. My watchlist keeps track of the films and series I want to see.</p>
+    <a class="btn" href="#bpm">See BPM.ai</a>
   </div>
   <div class="board">
     <a href="#bpm"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="96" y="4" width="8" height="26" rx="4" fill="#ddd"/><circle cx="100" cy="108" r="84" fill="#1d1a14"/><g fill="none" stroke="#4b4536" stroke-width="2"><circle cx="100" cy="108" r="72"/><circle cx="100" cy="108" r="60"/><circle cx="100" cy="108" r="48"/></g><path d="M100 108 48 52a76 76 0 0 1 36-19z" fill="#fff" opacity=".13"/><circle cx="100" cy="108" r="33" fill="#ff9f0a"/><path d="M100 75a33 33 0 0 1 0 66z" fill="#e4506d"/><circle cx="100" cy="108" r="6" fill="#1d1a14"/></svg><span>BPM.ai</span></a>
-    <a href="#beatmix"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="96" y="14" width="8" height="34" rx="4" fill="#ddd"/><rect x="12" y="42" width="176" height="128" rx="12" fill="#ff7361"/><path d="M12 150h176v8a12 12 0 0 1-12 12H24a12 12 0 0 1-12-12z" fill="#c94534"/><circle cx="56" cy="92" r="34" fill="#1d1a14"/><circle cx="144" cy="92" r="34" fill="#1d1a14"/><circle cx="56" cy="92" r="11" fill="#ffc629"/><circle cx="144" cy="92" r="11" fill="#fff"/><path d="M56 92 40 68M144 92l22-18" stroke="#fff" stroke-width="3"/><rect x="58" y="136" width="84" height="7" rx="3" fill="#1d1a14"/><rect x="84" y="128" width="13" height="23" rx="3" fill="#fff"/></svg><span>Beatmix DJ</span></a>
-    <a href="#playlist"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6v14" stroke="#ddd" stroke-width="8" stroke-linecap="round"/><rect x="60" y="18" width="80" height="104" rx="40" fill="#e9e4d8"/><path d="M100 18a40 40 0 0 1 40 40v24a40 40 0 0 1-40 40z" fill="#c4bca9"/><path d="M60 48h80M60 64h80M60 80h80" stroke="#1d1a14" stroke-width="5"/><path d="M44 74v10a56 56 0 0 0 112 0V74" fill="none" stroke="#1d1a14" stroke-width="9" stroke-linecap="round"/><path d="M100 140v32" stroke="#1d1a14" stroke-width="10"/><rect x="60" y="168" width="80" height="16" rx="8" fill="#dc3522"/></svg><span>Playlist DJ</span></a>
-    <a href="#wardrobe"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M90 24a11 11 0 1 1 16 10c-5 3-6 6-6 12" fill="none" stroke="#ddd" stroke-width="7" stroke-linecap="round"/><path d="M76 46 100 60l24-14 52 28-15 40-18-7v81H57v-81l-18 7-15-40z" fill="#f4eee0"/><path d="M100 60l24-14 52 28-15 40-18-7v81h-43z" fill="#dcd2bb"/><path d="M76 46l12 30 12-16 12 16 12-30" fill="#fff" stroke="#1d1a14" stroke-width="3" stroke-linejoin="round"/><path d="M100 62v126" stroke="#1d1a14" stroke-width="3"/><path d="M114 100h20v22l-10 6-10-6z" fill="#dc3522"/></svg><span>Wardrobe stylist</span></a>
-    <a href="#self-check"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="17" r="8" fill="none" stroke="#ddd" stroke-width="6"/><ellipse cx="100" cy="82" rx="54" ry="60" fill="#0f5d5a"/><ellipse cx="100" cy="82" rx="42" ry="48" fill="#cdeeea"/><path d="M70 116 128 48a48 48 0 0 1 12 24l-46 57a40 40 0 0 1-24-13z" fill="#fff" opacity=".75"/><path d="M91 140h18l5 46a8 8 0 0 1-8 8H94a8 8 0 0 1-8-8z" fill="#0f5d5a"/><path d="M100 140h9l5 46a8 8 0 0 1-8 8h-6z" fill="#0a403e"/></svg><span>Self-check</span></a>
-    <a href="#agent"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 10v30" stroke="#ddd" stroke-width="7"/><circle cx="100" cy="14" r="9" fill="#dc3522"/><rect x="38" y="40" width="124" height="88" rx="20" fill="#3f7fd0"/><path d="M100 40h42a20 20 0 0 1 20 20v48a20 20 0 0 1-20 20h-42z" fill="#2c62aa"/><rect x="54" y="58" width="92" height="50" rx="12" fill="#1d1a14"/><circle cx="80" cy="80" r="9" fill="#ffc629"/><circle cx="120" cy="80" r="9" fill="#ffc629"/><path d="M88 97h24" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M62 136h76l8 48H54z" fill="#3f7fd0"/><path d="M100 136h38l8 48h-46z" fill="#2c62aa"/><path d="M54 144 30 168M146 144l24 24" stroke="#1d1a14" stroke-width="10" stroke-linecap="round"/></svg><span>AI agents</span></a>
+    <a href="#watchlist"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="96" y="4" width="8" height="34" rx="4" fill="#ddd"/><g transform="rotate(-9 24 74)"><rect x="20" y="46" width="160" height="28" rx="5" fill="#fff"/><path d="M44 46h24L52 74H28zM92 46h24l-16 28H76zM140 46h24l-16 28h-24z" fill="#1d1a14"/></g><rect x="20" y="78" width="160" height="106" rx="7" fill="#1d1a14"/><path d="M20 78h160v26H20z" fill="#fff"/><path d="M28 78h24l16 26H44zM76 78h24l16 26H92zM124 78h24l16 26h-24z" fill="#1d1a14"/><path d="M34 126h132M34 148h132M100 126v46" stroke="#fff" stroke-width="3" opacity=".5"/><path d="M128 154l22 11-22 11z" fill="#dc3522"/><circle cx="29" cy="76" r="6" fill="#ffc629"/></svg><span>My watchlist</span></a>
   </div>
 </section>
 
@@ -103,29 +106,80 @@ footer{background:var(--red);color:#fff;padding:24px max(20px,calc((100vw - 1180
   <div class="phones"><img src="img/bpm-now-playing.webp" width="540" height="1170" alt="BPM.ai playing a house track, with the next mix shown below the controls"><img src="img/bpm-mix.webp" width="540" height="1170" alt="The Mix tab in BPM.ai with a house set ready to start"></div>
 </section>
 
-<section class="band tools" id="tools">
-  <h2>Tools for your browser</h2>
-  <article class="tool" id="beatmix"><h3>Beatmix DJ</h3><div><p>Add your own audio files and two decks take over. It finds each song's tempo and key, puts the queue in a good order and blends every change on the beat.</p><small>Has demo loops, so you can try it without any files.</small></div><a class="btn" href="https://claude.ai/artifact/E9ZVjQWyZrwGt1W4ruYVfG">Open Beatmix DJ</a></article>
-  <article class="tool" id="playlist"><h3>Playlist DJ</h3><div><p>Paste a list of songs or add screenshots of a playlist, then pick an occasion. It arranges the set, writes a DJ intro for each song and takes requests.</p><small>Needs a Claude account. Songs open in YouTube Music.</small></div><a class="btn" href="https://claude.ai/artifact/YReFrbXWgLa54w8nmrxso8">Open Playlist DJ</a></article>
-  <article class="tool" id="self-check"><h3>Narcissistic traits self-check</h3><div><p>18 statements, about 3 minutes, and a score for six traits with notes on how to read it.</p><small>For self-reflection, not a diagnosis. Your answers stay in your browser.</small></div><a class="btn" href="self-check.html">Start the check</a></article>
-  <article class="tool" id="agent"><h3>What an AI agent is</h3><div><p>A short animation about how an agent differs from a chatbot, how it uses tools, and where you stay in charge.</p><small>Includes a written transcript.</small></div><a class="btn" href="https://claude.ai/artifact/4dVs6cLLavgbWrrcxWEzTR">Watch it</a></article>
-  <article class="tool" id="wardrobe"><h3>Wardrobe stylist</h3><div><p>Upload photos of your clothes, choose the occasion and the weather, and get complete outfits made only from pieces you own.</p><small>In private use for now, because it stores personal photos.</small></div><strong>Not public yet. <a href="#contact" data-tool="Wardrobe stylist">Ask about it</a></strong></article>
+<section class="band list" id="watchlist">
+  <h2>My watchlist</h2>
+  <p>Films and series I want to see, and the ones I've finished. Seen something good? <a href="#contact" data-tool="My watchlist">Suggest one</a>.</p>
+  <div class="find">
+    <div class="tabs" id="tabs" role="group" aria-label="Show"><button data-s="0" aria-pressed="true">To watch</button><button data-s="1" aria-pressed="false">Watched</button><button data-s="" aria-pressed="false">All</button></div>
+    <label for="q">Search<input id="q" type="search" placeholder="Title or language"></label>
+    <label for="genre">Genre<select id="genre"><option value="">Any genre</option></select></label>
+  </div>
+  <p id="count" role="status"></p>
+  <ul id="films"></ul>
 </section>
 
 <section class="band say" id="contact">
-  <div><h2>Ask a question or suggest a tool</h2><p>Tell me what broke, what's missing, or what you'd like to see built.</p><p>You can also write to <a href="mailto:hello@handikits.com"><b>hello@handikits.com</b></a>.</p></div>
+  <div><h2>Get in touch</h2><p>Ask about BPM.ai, or tell me what I should watch next.</p><p>You can also write to <a href="mailto:hello@handikits.com"><b>hello@handikits.com</b></a>.</p></div>
   <form id="form">
-    <label for="about">What is it about?<select id="about"><option>A new idea</option><option>BPM.ai</option><option>Beatmix DJ</option><option>Playlist DJ</option><option>Wardrobe stylist</option><option>Self-check</option><option>What an AI agent is</option></select></label>
+    <label for="about">What is it about?<select id="about"><option>BPM.ai</option><option>My watchlist</option><option>Something else</option></select></label>
     <label for="text">Message<textarea id="text" required></textarea></label>
     <button class="btn">Write the email</button>
     <p id="note" role="status">This opens your email app with the message filled in.</p>
   </form>
 </section>
 </main>
-<footer><span>Handikits</span><span>Every tool here is free.</span></footer>
+<footer><span>Handikits</span><span>Built with AI</span></footer>
 <script>
 {
+// Title, type, genre, year, language, watched (1) or still to watch (0)
+const FILMS=[
+["Parasite","Movie","Thriller",2019,"Korean",0],
+["Station Eleven","Limited series","Sci-fi",2021,"English",0],
+["The Lunchbox","Movie","Romance",2013,"Hindi",0],
+["Project Hail Mary","Movie","Sci-fi",2026,"English",0],
+["Up in the Air","Movie","Drama",2009,"English",0],
+["Bolt","Movie","Animation",2008,"Hindi dub",0],
+["Wonder","Movie","Drama",2017,"English",0],
+["We Live in Time","Movie","Romance",2024,"English",0],
+["The Swimmers","Movie","Drama",2022,"English, Arabic",0],
+["3 Body Problem","Series","Sci-fi",2024,"English",0],
+["Clayface","Movie","Horror",2026,"English",0],
+["Migration","Movie","Animation",2023,"English, Hindi dub",0],
+["Jack Ryan: Ghost War","Movie","Action",2026,"English",0],
+["Barfi!","Movie","Romance",2012,"Hindi",0],
+["The Mentalist","Series","Crime",2008,"English",0],
+["The Man in the High Castle","Series","Sci-fi",2015,"English",0],
+["From","Series","Horror",2022,"English",0],
+["Undekhi","Series","Thriller",2020,"Hindi",0],
+["Zero Day","Limited series","Thriller",2025,"English",0],
+["Teach You a Lesson","Limited series","Action",2026,"Korean",0],
+["The Map of Longing","Limited series","Romance",2026,"Spanish",0],
+["The Sheep Detectives","Movie","Comedy",2026,"English",0],
+["Mayday","Movie","Action",2026,"English",0],
+["My Oxford Year","Movie","Romance",2025,"English",0],
+["The Sunset Limited","Movie","Drama",2011,"English",0],
+["Hoppers","Movie","Animation",2026,"Hindi dub",1],
+["Oppenheimer","Movie","Drama",2023,"English",1],
+["The Rip","Movie","Crime",2026,"English",1],
+["Gifted","Movie","Drama",2017,"English",1],
+["War Machine","Movie","Action",2026,"English",1],
+["Welcome","Movie","Drama",2009,"French",1],
+["Big World","Movie","Drama",2024,"Mandarin",1],
+["Tamasha","Movie","Romance",2015,"Hindi",1],
+["The Bus","Documentary","Documentary",2026,"French",1],
+["Adarsh Baal Vidyalaya","Series","Comedy",2026,"Hindi",1],
+["Shameless","Series","Comedy",2011,"English",1],
+["The Bear","Series","Comedy",2022,"English",1]
+];
 const EMAIL='hello@handikits.com',$=i=>document.getElementById(i);
+let show='0';
+$('genre').insertAdjacentHTML('beforeend',[...new Set(FILMS.map(f=>f[2]))].sort().map(g=>`<option>${g}</option>`).join(''));
+const draw=()=>{const q=$('q').value.trim().toLowerCase(),g=$('genre').value,
+  L=FILMS.filter(f=>(show===''||f[5]==show)&&(!g||f[2]===g)&&(f[0]+' '+f[4]).toLowerCase().includes(q));
+  $('count').textContent=L.length?L.length+(L.length===1?' title':' titles'):'Nothing matches. Try another genre or search.';
+  $('films').innerHTML=L.map(f=>`<li${f[5]?' class="seen"':''}><b>${f[0]}</b><span>${f[1]===f[2]?f[1]:f[1]+', '+f[2].toLowerCase()} · ${f[3]}</span><span>${f[4]}${f[5]?' · Watched':''}</span></li>`).join('')};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show=b.dataset.s;for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);draw()});
+$('q').addEventListener('input',draw);$('genre').addEventListener('change',draw);draw();
 document.querySelectorAll('[data-tool]').forEach(a=>a.addEventListener('click',()=>{$('about').value=a.dataset.tool}));
 $('form').addEventListener('submit',e=>{e.preventDefault();
   location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Handikits: '+$('about').value)}&body=${encodeURIComponent($('text').value)}`;
