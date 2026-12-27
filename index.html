@@ -3,189 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Handikits</title>
-<meta name="claude:search" content="The Handikits website. A yellow workshop pegboard shows two projects built with AI: BPM.ai, an Android app that mixes music by itself, and a film and TV watchlist that visitors can search and filter. A contact form is at the end.">
-<meta name="description" content="Handikits is home to BPM.ai, an Android app that mixes your music by itself, and my film and TV watchlist. Both built with AI.">
-<meta name="theme-color" content="#ffc629">
+<title>BPM.ai by Handikits</title>
+<meta name="description" content="BPM.ai is a free Android app that mixes your music by itself, on the beat, from the first song to the last.">
+<meta name="theme-color" content="#ff9f0a">
 <link rel="canonical" href="https://handikits.com/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Handikits: things I've built with AI">
-<meta property="og:description" content="BPM.ai, an app that mixes your music by itself, and my film and TV watchlist.">
+<meta property="og:title" content="BPM.ai: an AI DJ for your phone">
+<meta property="og:description" content="A free Android app that mixes your music by itself, on the beat.">
 <meta property="og:url" content="https://handikits.com/">
 <meta property="og:image" content="https://handikits.com/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon.png"><link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light;--sun:#ffc629;--ink:#1d1a14;--red:#dc3522;--pale:#fff3cf}
+:root{color-scheme:light;--sun:#ff9f0a;--ink:#17131a;--pink:#e4506d;--g:max(20px,calc((100vw - 1160px)/2))}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--sun);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:"Bowlby One",Rubik,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(33px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,36px)}
-p{margin:0;max-width:62ch}img,svg{max-width:100%;display:block}a{color:inherit}
-.band{padding:clamp(40px,6vw,76px) max(20px,calc((100vw - 1180px)/2))}
-.btn{font:700 17px/1.2 Rubik,sans-serif;display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;border:0;border-radius:8px;background:var(--red);color:#fff;text-decoration:none;cursor:pointer}
-.btn:hover{background:#b82716}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px max(20px,calc((100vw - 1180px)/2))}
-.logo{font:400 22px/1 "Bowlby One",Rubik,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}.logo svg{width:36px}
-nav{display:flex;gap:4px}nav a{padding:12px 10px;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline}
-
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 52px;align-items:center;padding-top:20px}
-.hero p{font-size:19px;margin:18px 0 26px}
-.board{background:radial-gradient(circle,#7d4a1c 0 3px,#0000 3.6px) 0 0/25px 25px,#c98a4b;border:12px solid #8f5522;border-radius:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:36px 20px;box-shadow:0 14px 0 #0002}
-.board a{text-decoration:none;text-align:center;border-radius:8px;display:grid;justify-items:center;align-content:space-between;gap:8px}
-.board svg{width:100%;max-width:230px;filter:drop-shadow(6px 8px 0 #0004);transform-origin:50% 8%;transition:transform .25s}
-.board a:hover svg{transform:rotate(-4deg)}
-.board span{background:#fff;font-weight:500;font-size:15px;line-height:1.2;padding:6px 10px;border-radius:3px}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.board{padding:16px 4px;gap:14px 4px;border-width:8px}.board span{font-size:13px;padding:5px 6px}header{flex-wrap:wrap;gap:4px 12px}nav{margin-left:-10px}}
-@media(prefers-reduced-motion:reduce){.board svg{transition:none}}
-
-.bpm{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 60px;align-items:center}
-.bpm p{margin-top:16px}.bpm ul{margin:18px 0 0;padding-left:20px}.bpm li{margin:7px 0}.bpm li::marker{color:var(--sun)}
-.get{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}.get a+a{padding:12px 0;font-weight:500}.bpm :focus-visible{outline-color:#fff}.bpm small{display:block;font-size:15px;margin-top:22px;color:#d6d0c2;max-width:60ch}
-.phones{display:flex;justify-content:center;gap:20px}.phones img{width:calc(50% - 10px);max-width:250px;height:auto;border-radius:22px;border:6px solid #4a4538;align-self:start}.phones img+img{margin-top:44px}
-@media(max-width:760px){.bpm{grid-template-columns:minmax(0,1fr)}}
-
-.list{background:#7a1020;color:#fff}
-.list>p{margin-top:12px}
-.find{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px;align-items:end}.find label{flex:1 1 200px}
-.find input{font:16px/1.4 Rubik,sans-serif;min-height:48px;padding:10px 14px;border:0;border-radius:8px;width:100%;background:#fff;color:var(--ink)}.find select{border:0;color:var(--ink)}
-.tabs{display:flex;gap:8px;flex-wrap:wrap}
-.tabs button{font:500 16px/1.2 Rubik,sans-serif;min-height:48px;padding:10px 16px;border:2px solid #fff;border-radius:8px;background:none;color:#fff;cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
-.list :focus-visible{outline-color:#fff}
-#count{font-size:15px;color:#f3cdd3;margin:0 0 16px}
-#films{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
-#films li{background:#fff;color:var(--ink);border-radius:8px;padding:14px 16px}
-#films b{display:block;font-size:18px;line-height:1.25}#films span{display:block;font-size:15px;color:#5c5546;margin-top:4px}
-#films li.seen{background:#f7dfe2}
-
-.say{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 60px}
-.say p{margin-top:16px}.say form{display:grid;gap:16px;background:#fff;padding:24px;border-radius:10px;box-shadow:0 10px 0 #0002}
-label{font-weight:500;display:grid;gap:6px}
-select,textarea{font:16px/1.4 Rubik,sans-serif;color:inherit;background:#fff;border:2px solid var(--ink);border-radius:8px;padding:12px;width:100%;min-height:48px}textarea{min-height:130px;resize:vertical}
-form .btn{justify-self:start}form p{margin:0;font-size:15px}
-@media(max-width:760px){.say{grid-template-columns:minmax(0,1fr)}}
-footer{background:var(--red);color:#fff;padding:24px max(20px,calc((100vw - 1180px)/2));display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+h1{font-size:clamp(35px,5.2vw,58px)}h2{font-size:clamp(27px,3.6vw,38px)}h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:60ch}h2+p{margin-top:14px}img,svg{max-width:100%;display:block}a{color:inherit}
+section{padding:clamp(48px,7vw,88px) var(--g)}
+.dark{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.btn{font-weight:700;line-height:1.2;display:inline-flex;align-items:center;min-height:52px;padding:14px 24px;border-radius:26px;background:var(--ink);color:#fff;text-decoration:none}.btn:hover{background:#3a3040}
+.btn:focus-visible{outline-color:var(--ink)}
+.get{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:28px}.get a+a{padding:12px 0;font-weight:500}
+.top{background:var(--sun);overflow:hidden}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 16px;padding:16px var(--g)}
+.logo{font:400 23px/1 "Bowlby One",Rubik,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}.logo img{width:42px;height:42px;border-radius:10px}
+nav{display:flex;gap:4px;margin:0 -10px}nav a{padding:12px 10px;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 40px;align-items:center;padding-block:20px 0}
+.hero p{font-size:20px;margin-top:20px}.hero small{display:block;font-size:15px;margin-top:18px}
+.hero>div:first-child{padding-bottom:64px}
+.show{position:relative;height:540px}.rec{position:absolute;width:640px;max-width:none;left:50%;top:0;margin-left:-320px}
+.phone{border:7px solid var(--ink);border-radius:32px;background:var(--ink);height:auto}
+.show .phone{position:absolute;width:290px;left:50%;top:36px;margin-left:-145px;box-shadow:14px 14px 0 #0003}
+@media(prefers-reduced-motion:no-preference){.rec g:first-child{animation:s 60s linear infinite;transform-origin:300px 300px}@keyframes s{to{transform:rotate(360deg)}}}
+.deck{margin:34px 0 30px;position:relative}.deck b{display:block;font-size:16px}.deck b:last-child{text-align:right}.deck svg{width:100%;margin:8px 0}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px}
+.moves{background:#b92c4b;color:#fff}.moves .three{margin-top:32px}.moves h3{font-size:22px}
+.vibe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 60px;align-items:center}
+.pair{display:flex;gap:20px;justify-content:center}.pair img{width:calc(50% - 10px);max-width:250px;align-self:start}.pair img+img{margin-top:44px}
+.vibe ul{padding-left:20px;margin:20px 0 0}.vibe li{margin:9px 0}.vibe li::marker{color:var(--pink)}
+.play{background:var(--sun)}.play .three{margin-top:30px}
+ol{list-style:none;counter-reset:n;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px}
+ol li{counter-increment:n}ol li::before{content:counter(n);font:400 44px/1 "Bowlby One",Rubik,sans-serif;color:var(--sun);display:block;margin-bottom:10px}
+#install .btn{background:var(--sun);color:var(--ink)}#install .btn:hover{background:#ffb640}#install .btn:focus-visible{outline-color:#fff}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 60px}.about h2{font-size:26px}
+footer{background:var(--sun);padding:22px var(--g);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){.hero,.vibe,.about{grid-template-columns:minmax(0,1fr)}.hero>div:first-child{padding-bottom:0}.three,ol{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.show{height:470px}}
 </style>
 </head>
 <body>
-<header>
-  <a class="logo" href="#top" id="top"><svg viewBox="0 0 64 56" aria-hidden="true"><path d="M23 14V9a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v5" fill="none" stroke="#1d1a14" stroke-width="5"/><rect x="7" y="13" width="50" height="38" rx="5" fill="#dc3522"/><path d="M7 28h50" stroke="#1d1a14" stroke-width="4"/><rect x="27" y="22" width="10" height="12" rx="2" fill="#fff"/></svg>Handikits</a>
-  <nav aria-label="Main"><a href="#bpm">BPM.ai</a><a href="#watchlist">Watchlist</a><a href="#contact">Contact</a></nav>
-</header>
-<main>
-<section class="band hero">
-  <div>
-    <h1>Things I've built with AI</h1>
-    <p>BPM.ai is an app that mixes your music like a DJ. My watchlist keeps track of the films and series I want to see.</p>
-    <a class="btn" href="#bpm">Get BPM.ai</a>
-  </div>
-  <div class="board">
-    <a href="#bpm"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="96" y="4" width="8" height="26" rx="4" fill="#ddd"/><circle cx="100" cy="108" r="84" fill="#1d1a14"/><g fill="none" stroke="#4b4536" stroke-width="2"><circle cx="100" cy="108" r="72"/><circle cx="100" cy="108" r="60"/><circle cx="100" cy="108" r="48"/></g><path d="M100 108 48 52a76 76 0 0 1 36-19z" fill="#fff" opacity=".13"/><circle cx="100" cy="108" r="33" fill="#ff9f0a"/><path d="M100 75a33 33 0 0 1 0 66z" fill="#e4506d"/><circle cx="100" cy="108" r="6" fill="#1d1a14"/></svg><span>BPM.ai</span></a>
-    <a href="#watchlist"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="96" y="4" width="8" height="34" rx="4" fill="#ddd"/><g transform="rotate(-9 24 74)"><rect x="20" y="46" width="160" height="28" rx="5" fill="#fff"/><path d="M44 46h24L52 74H28zM92 46h24l-16 28H76zM140 46h24l-16 28h-24z" fill="#1d1a14"/></g><rect x="20" y="78" width="160" height="106" rx="7" fill="#1d1a14"/><path d="M20 78h160v26H20z" fill="#fff"/><path d="M28 78h24l16 26H44zM76 78h24l16 26H92zM124 78h24l16 26h-24z" fill="#1d1a14"/><path d="M34 126h132M34 148h132M100 126v46" stroke="#fff" stroke-width="3" opacity=".5"/><path d="M128 154l22 11-22 11z" fill="#dc3522"/><circle cx="29" cy="76" r="6" fill="#ffc629"/></svg><span>My watchlist</span></a>
+<main><div class="top">
+<header><a class="logo" href="#"><img src="img/logo.webp" width="256" height="256" alt="">BPM.ai</a><nav aria-label="Main"><a href="#how">How it works</a><a href="#install">Install</a><a href="#help">Help</a></nav></header>
+<section class="hero">
+  <div><h1>An AI DJ that mixes your music by itself</h1>
+  <p>Pick a genre, a playlist or just one song. BPM.ai blends each track into the next on the beat, so the party never goes quiet.</p>
+  <div class="get"><a class="btn" href="https://github.com/handikits/BPM.ai/releases/latest">Download for Android</a><a href="#install">How to install it</a></div>
+  <small>Free, for Android 8.0 or newer.</small></div>
+  <div class="show"><svg class="rec" viewBox="0 0 600 600" aria-hidden="true"><g stroke="#17131a" stroke-width="9" stroke-linecap="round"><path d="M505 300L535 300"/><path d="M504 321L563 328"/><path d="M501 343L548 353"/><path d="M495 363L556 383"/><path d="M487 383L533 404"/><path d="M478 402L520 427"/><path d="M466 420L508 451"/><path d="M452 437L494 475"/><path d="M437 452L479 499"/><path d="M420 466L450 506"/><path d="M402 478L430 525"/><path d="M383 487L399 522"/><path d="M363 495L383 555"/><path d="M343 501L352 546"/><path d="M321 504L328 567"/><path d="M300 505L300 549"/><path d="M279 504L273 555"/><path d="M257 501L246 552"/><path d="M237 495L218 552"/><path d="M217 487L192 542"/><path d="M198 478L173 520"/><path d="M180 466L150 507"/><path d="M163 452L133 486"/><path d="M148 437L99 481"/><path d="M134 420L98 447"/><path d="M122 402L70 433"/><path d="M113 383L80 398"/><path d="M105 363L51 381"/><path d="M99 343L48 354"/><path d="M96 321L34 328"/><path d="M95 300L40 300"/><path d="M96 279L49 274"/><path d="M99 257L47 246"/><path d="M105 237L57 221"/><path d="M113 217L53 190"/><path d="M122 198L83 175"/><path d="M134 180L88 146"/><path d="M148 163L122 140"/><path d="M163 148L122 102"/><path d="M180 134L150 93"/><path d="M197 122L166 68"/><path d="M217 113L197 68"/><path d="M237 105L222 60"/><path d="M257 99L246 46"/><path d="M279 96L273 41"/><path d="M300 95L300 32"/><path d="M321 96L326 50"/><path d="M343 99L354 48"/><path d="M363 105L375 68"/><path d="M383 113L410 54"/><path d="M402 122L426 81"/><path d="M420 134L456 85"/><path d="M437 148L465 116"/><path d="M452 163L492 127"/><path d="M466 180L511 147"/><path d="M478 198L529 168"/><path d="M487 217L542 192"/><path d="M495 237L538 223"/><path d="M501 257L553 246"/><path d="M504 279L549 274"/></g><circle cx="300" cy="300" r="186" fill="#17131a"/><g fill="none" stroke="#463d4c" stroke-width="2"><circle cx="300" cy="300" r="166"/><circle cx="300" cy="300" r="146"/><circle cx="300" cy="300" r="126"/></g></svg><img class="phone" src="img/bpm-now-playing.webp" width="540" height="1170" alt="BPM.ai playing a house track, showing its tempo, key and the next planned mix"></div>
+</section>
+</div>
+<section class="dark" id="how">
+  <h2>It listens first, then mixes</h2>
+  <div class="deck"><b>The song playing now fades out</b><svg viewBox="0 0 900 300" aria-hidden="true"><rect x="330" y="0" width="240" height="300" rx="10" fill="#fff" opacity=".12"/><path d="M10 29v92M20 51v48M30 53v44M40 48v54M50 29v92M60 52v46M70 54v42M80 48v54M90 29v92M100 38v73M110 41v69M120 41v68M130 29v92M140 51v48M150 45v59M160 50v50M170 29v92M180 52v46M190 53v44M200 51v48M210 29v92M220 38v73M230 40v70M240 40v69M250 29v92M260 41v69M270 52v47M280 49v51M290 29v92M300 44v63M310 42v66M320 40v71M330 29v92M340 39v72M350 53v43M360 44v62M370 31v88M380 46v59M390 50v51M400 56v38M410 39v72M420 54v43M430 60v30M440 51v49M450 46v57M460 54v41M470 59v32M480 62v25M490 54v42M500 60v30M510 64v22M520 63v24M530 62v26M540 66v17M550 69v12M560 71v9" stroke="#ff9f0a" stroke-width="6" stroke-linecap="round"/><path d="M335 219v11M345 220v10M355 219v11M365 219v11M375 212v26M385 217v17M395 212v26M405 216v17M415 204v42M425 215v21M435 208v34M445 211v29M455 196v57M465 205v39M475 205v40M485 206v39M495 189v72M505 194v63M515 205v41M525 200v50M535 181v88M545 201v47M555 194v63M565 200v50M575 179v92M585 199v53M595 192v67M605 199v52M615 179v92M625 195v60M635 189v73M645 203v44M655 179v92M665 204v42M675 201v48M685 191v68M695 179v92M705 194v62M715 201v49M725 199v52M735 179v92M745 202v46M755 197v57M765 204v42M775 179v92M785 192v65M795 189v72M805 188v74M815 179v92M825 192v66M835 188v75M845 205v41M855 179v92M865 200v50M875 188v75M885 191v68M895 179v92" stroke="#ff6f8c" stroke-width="6" stroke-linecap="round"/><path d="M450 0v300" stroke="#fff" stroke-width="3" stroke-dasharray="8 8"/></svg><b>The next song comes in on the same beat</b></div>
+  <div class="three">
+    <div><h3>Studies every song</h3><p>It works out the tempo, beats, key and structure on your phone before a song joins the set.</p></div>
+    <div><h3>Picks what fits next</h3><p>It looks for a similar tempo and a matching key, and shows you why each song was chosen.</p></div>
+    <div><h3>Finds the right moment</h3><p>It leaves one song and enters the other at natural points in the music, with the beats lined up.</p></div>
   </div>
 </section>
-
-<section class="band bpm" id="bpm">
-  <div>
-    <h2>BPM.ai mixes your music by itself</h2>
-    <p>An Android app that listens to each song, works out its tempo, beats and key, and blends it into the next one on the beat.</p>
-    <ul>
-      <li>Plays songs on your phone, YouTube Music, or Spotify and Apple Music playlist links</li>
-      <li>Set the mood, tempo range, genre and language, including Bollywood and Punjabi</li>
-      <li>Start from one song and similar ones follow</li>
-      <li>Works with Android Auto and can cast to a TV</li>
-    </ul>
-    <div class="get"><a class="btn" href="https://github.com/handikits/BPM.ai/releases/latest">Download for Android</a><a href="https://github.com/handikits/BPM.ai/blob/main/docs/INSTALL.md">How to install it</a></div>
-    <p>It's free. The button opens the download page on GitHub, where you tap the file ending in .apk.</p>
-    <small>Needs Android 8.0 or newer, or Android 13 for YouTube Music. BPM.ai is a modified version of <a href="https://github.com/suryablaze02-byte/FireTheDJ">FireTheDJ</a> by Surya Vardhan, under the GNU GPL v3, and its <a href="https://github.com/handikits/BPM.ai">source code</a> is public. It isn't affiliated with YouTube, Google, Spotify or Apple.</small>
-  </div>
-  <div class="phones"><img src="img/bpm-now-playing.webp" width="540" height="1170" alt="BPM.ai playing a house track, with the next mix shown below the controls"><img src="img/bpm-mix.webp" width="540" height="1170" alt="The Mix tab in BPM.ai with a house set ready to start"></div>
+<section class="moves">
+  <h2>Real DJ moves</h2><p>Choose Smooth for clean blends, or Trickster for tricks all through the set.</p>
+  <div class="three"><div><h3>Bass swap</h3><p>Both songs play together, then the bass jumps from one to the other.</p></div><div><h3>Echo-out</h3><p>The last beat rings out in echoes as the next song lands.</p></div><div><h3>Filter fade</h3><p>One song sinks away underwater while the next opens up.</p></div><div><h3>Loop and ramp</h3><p>A short loop speeds up until it matches the next song.</p></div><div><h3>Vocal swap</h3><p>The new singer comes in over the old beat.</p></div><div><h3>Backspin</h3><p>The record spins backwards, straight into the drop.</p></div></div>
 </section>
-
-<section class="band list" id="watchlist">
-  <h2>My watchlist</h2>
-  <p>Films and series I want to see, and the ones I've finished. Seen something good? <a href="#contact" data-tool="My watchlist">Suggest one</a>.</p>
-  <div class="find">
-    <div class="tabs" id="tabs" role="group" aria-label="Show"><button data-s="0" aria-pressed="true">To watch</button><button data-s="1" aria-pressed="false">Watched</button><button data-s="" aria-pressed="false">All</button></div>
-    <label for="q">Search<input id="q" type="search" placeholder="Title or language"></label>
-    <label for="genre">Genre<select id="genre"><option value="">Any genre</option></select></label>
-  </div>
-  <p id="count" role="status"></p>
-  <ul id="films"></ul>
+<section class="vibe">
+  <div><h2>Change the mood without stopping the music</h2><p>The current song plays on, and everything after it is picked again to match.</p>
+  <ul><li>Moods from Chill and Romantic to Workout and Only bangers</li><li>Bollywood, Punjabi, Telugu, Tamil, Kannada, Malayalam and English</li><li>House, techno, hip-hop, Latin, rock and more</li><li>Short, normal or long mixes, and a tempo range you set</li><li>A DJ desk for choosing the next song and mix by hand</li><li>A sleep timer that fades the music out</li></ul></div>
+  <div class="pair"><img class="phone" loading="lazy" src="img/bpm-vibe.webp" width="540" height="1170" alt="Choosing a mood and tempo for the set"><img class="phone" loading="lazy" src="img/bpm-genre.webp" width="540" height="1170" alt="Choosing the language and genre of the songs coming up"></div>
 </section>
-
-<section class="band say" id="contact">
-  <div><h2>Get in touch</h2><p>Ask about BPM.ai, or tell me what I should watch next.</p><p>You can also write to <a href="mailto:hello@handikits.com"><b>hello@handikits.com</b></a>.</p></div>
-  <form id="form">
-    <label for="about">What is it about?<select id="about"><option>BPM.ai</option><option>My watchlist</option><option>Something else</option></select></label>
-    <label for="text">Message<textarea id="text" required></textarea></label>
-    <button class="btn">Write the email</button>
-    <p id="note" role="status">This opens your email app with the message filled in.</p>
-  </form>
+<section class="play">
+  <h2>Bring your own music, play it anywhere</h2>
+  <div class="three">
+    <div><h3>Your music</h3><p>Mix the songs saved on your phone, or stream from YouTube Music on Android 13 or newer.</p></div>
+    <div><h3>Your playlists</h3><p>Paste a Spotify or Apple Music playlist link. The songs are found and played from YouTube.</p></div>
+    <div><h3>Car and TV</h3><p>Use it with Android Auto, or cast the mix to a TV with full-screen visuals.</p></div>
+  </div>
+</section>
+<section class="dark" id="install">
+  <h2>Install it in three steps</h2><p>BPM.ai isn't on the Play Store yet, so you install it from a file.</p>
+  <ol><li><h3>Download</h3><p>Open the download page on your phone and tap the file ending in .apk.</p></li><li><h3>Allow it</h3><p>Open the file. If Android blocks it, tap Settings and turn on "Allow from this source".</p></li><li><h3>Install and add music</h3><p>Tap Install, then Open. A short tour shows you around.</p></li></ol>
+  <div class="get"><a class="btn" href="https://github.com/handikits/BPM.ai/releases/latest">Download for Android</a><a href="https://github.com/handikits/BPM.ai/blob/main/docs/INSTALL.md">Full install guide</a></div>
+</section>
+<section class="about" id="help">
+  <div><h2>Something not working?</h2><p>Check the <a href="https://github.com/handikits/BPM.ai/blob/main/docs/INSTALL.md#troubleshooting">troubleshooting tips</a>, or <a href="https://github.com/handikits/BPM.ai/issues">report a problem or suggest an idea</a> on GitHub. You need a free GitHub account to post.</p></div>
+  <div><h2>Built on FireTheDJ</h2><p>BPM.ai is a modified version of <a href="https://github.com/suryablaze02-byte/FireTheDJ">FireTheDJ</a> by Surya Vardhan, who made the mixing engine and most of the design. Both are open source under the GNU GPL v3, and you can read the <a href="https://github.com/handikits/BPM.ai">BPM.ai source code</a>.</p></div>
 </section>
 </main>
-<footer><span>Handikits</span><span>Built with AI</span></footer>
-<script>
-{
-// Title, type, genre, year, language, watched (1) or still to watch (0)
-const FILMS=[
-["Parasite","Movie","Thriller",2019,"Korean",0],
-["Station Eleven","Limited series","Sci-fi",2021,"English",0],
-["The Lunchbox","Movie","Romance",2013,"Hindi",0],
-["Project Hail Mary","Movie","Sci-fi",2026,"English",0],
-["Up in the Air","Movie","Drama",2009,"English",0],
-["Bolt","Movie","Animation",2008,"Hindi dub",0],
-["Wonder","Movie","Drama",2017,"English",0],
-["We Live in Time","Movie","Romance",2024,"English",0],
-["The Swimmers","Movie","Drama",2022,"English, Arabic",0],
-["3 Body Problem","Series","Sci-fi",2024,"English",0],
-["Clayface","Movie","Horror",2026,"English",0],
-["Migration","Movie","Animation",2023,"English, Hindi dub",0],
-["Jack Ryan: Ghost War","Movie","Action",2026,"English",0],
-["Barfi!","Movie","Romance",2012,"Hindi",0],
-["The Mentalist","Series","Crime",2008,"English",0],
-["The Man in the High Castle","Series","Sci-fi",2015,"English",0],
-["From","Series","Horror",2022,"English",0],
-["Undekhi","Series","Thriller",2020,"Hindi",0],
-["Zero Day","Limited series","Thriller",2025,"English",0],
-["Teach You a Lesson","Limited series","Action",2026,"Korean",0],
-["The Map of Longing","Limited series","Romance",2026,"Spanish",0],
-["The Sheep Detectives","Movie","Comedy",2026,"English",0],
-["Mayday","Movie","Action",2026,"English",0],
-["My Oxford Year","Movie","Romance",2025,"English",0],
-["The Sunset Limited","Movie","Drama",2011,"English",0],
-["Hoppers","Movie","Animation",2026,"Hindi dub",1],
-["Oppenheimer","Movie","Drama",2023,"English",1],
-["The Rip","Movie","Crime",2026,"English",1],
-["Gifted","Movie","Drama",2017,"English",1],
-["War Machine","Movie","Action",2026,"English",1],
-["Welcome","Movie","Drama",2009,"French",1],
-["Big World","Movie","Drama",2024,"Mandarin",1],
-["Tamasha","Movie","Romance",2015,"Hindi",1],
-["The Bus","Documentary","Documentary",2026,"French",1],
-["Adarsh Baal Vidyalaya","Series","Comedy",2026,"Hindi",1],
-["Shameless","Series","Comedy",2011,"English",1],
-["The Bear","Series","Comedy",2022,"English",1]
-];
-const EMAIL='hello@handikits.com',$=i=>document.getElementById(i);
-let show='0';
-$('genre').insertAdjacentHTML('beforeend',[...new Set(FILMS.map(f=>f[2]))].sort().map(g=>`<option>${g}</option>`).join(''));
-const draw=()=>{const q=$('q').value.trim().toLowerCase(),g=$('genre').value,
-  L=FILMS.filter(f=>(show===''||f[5]==show)&&(!g||f[2]===g)&&(f[0]+' '+f[4]).toLowerCase().includes(q));
-  $('count').textContent=L.length?L.length+(L.length===1?' title':' titles'):'Nothing matches. Try another genre or search.';
-  $('films').innerHTML=L.map(f=>`<li${f[5]?' class="seen"':''}><b>${f[0]}</b><span>${f[1]===f[2]?f[1]:f[1]+', '+f[2].toLowerCase()} · ${f[3]}</span><span>${f[4]}${f[5]?' · Watched':''}</span></li>`).join('')};
-$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show=b.dataset.s;for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);draw()});
-$('q').addEventListener('input',draw);$('genre').addEventListener('change',draw);draw();
-document.querySelectorAll('[data-tool]').forEach(a=>a.addEventListener('click',()=>{$('about').value=a.dataset.tool}));
-$('form').addEventListener('submit',e=>{e.preventDefault();
-  location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Handikits: '+$('about').value)}&body=${encodeURIComponent($('text').value)}`;
-  $('note').textContent=`If your email app didn't open, write to ${EMAIL}.`});
-}
-</script>
+<footer><span>BPM.ai by Handikits</span><span>Not affiliated with YouTube, Google, Spotify or Apple.</span></footer>
 </body>
 </html>

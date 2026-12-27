@@ -1,5 +1,5 @@
-# Handikits
+# handikits.com
 
-The website at [handikits.com](https://handikits.com): BPM.ai and a film and TV watchlist, both built with AI.
+The website for [BPM.ai](https://github.com/handikits/BPM.ai), a free Android app that mixes your music by itself.
 
 Plain HTML and CSS with no build step. Changes pushed to `main` go live through GitHub Pages.
