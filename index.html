@@ -45,7 +45,7 @@ nav{display:flex;gap:4px}nav a{padding:12px 10px;font-weight:500;text-decoration
 
 .bpm{background:var(--ink);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 60px;align-items:center}
 .bpm p{margin-top:16px}.bpm ul{margin:18px 0 0;padding-left:20px}.bpm li{margin:7px 0}.bpm li::marker{color:var(--sun)}
-.bpm .soon{font-weight:700;color:var(--sun)}.bpm small{display:block;font-size:15px;margin-top:22px;color:#d6d0c2;max-width:60ch}
+.get{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:24px}.get a+a{padding:12px 0;font-weight:500}.bpm :focus-visible{outline-color:#fff}.bpm small{display:block;font-size:15px;margin-top:22px;color:#d6d0c2;max-width:60ch}
 .phones{display:flex;justify-content:center;gap:20px}.phones img{width:calc(50% - 10px);max-width:250px;height:auto;border-radius:22px;border:6px solid #4a4538;align-self:start}.phones img+img{margin-top:44px}
 @media(max-width:760px){.bpm{grid-template-columns:minmax(0,1fr)}}
 
@@ -82,7 +82,7 @@ footer{background:var(--red);color:#fff;padding:24px max(20px,calc((100vw - 1180
   <div>
     <h1>Things I've built with AI</h1>
     <p>BPM.ai is an app that mixes your music like a DJ. My watchlist keeps track of the films and series I want to see.</p>
-    <a class="btn" href="#bpm">See BPM.ai</a>
+    <a class="btn" href="#bpm">Get BPM.ai</a>
   </div>
   <div class="board">
     <a href="#bpm"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="96" y="4" width="8" height="26" rx="4" fill="#ddd"/><circle cx="100" cy="108" r="84" fill="#1d1a14"/><g fill="none" stroke="#4b4536" stroke-width="2"><circle cx="100" cy="108" r="72"/><circle cx="100" cy="108" r="60"/><circle cx="100" cy="108" r="48"/></g><path d="M100 108 48 52a76 76 0 0 1 36-19z" fill="#fff" opacity=".13"/><circle cx="100" cy="108" r="33" fill="#ff9f0a"/><path d="M100 75a33 33 0 0 1 0 66z" fill="#e4506d"/><circle cx="100" cy="108" r="6" fill="#1d1a14"/></svg><span>BPM.ai</span></a>
@@ -100,8 +100,9 @@ footer{background:var(--red);color:#fff;padding:24px max(20px,calc((100vw - 1180
       <li>Start from one song and similar ones follow</li>
       <li>Works with Android Auto and can cast to a TV</li>
     </ul>
-    <p class="soon">The download is coming soon. <a href="#contact" data-tool="BPM.ai">Ask to hear when it's out</a>.</p>
-    <small>Needs Android 8.0 or newer, or Android 13 for YouTube Music. BPM.ai is a modified version of <a href="https://github.com/suryablaze02-byte/FireTheDJ">FireTheDJ</a> by Surya Vardhan, under the GNU GPL v3. It isn't affiliated with YouTube, Google, Spotify or Apple.</small>
+    <div class="get"><a class="btn" href="https://github.com/handikits/BPM.ai/releases/latest">Download for Android</a><a href="https://github.com/handikits/BPM.ai/blob/main/docs/INSTALL.md">How to install it</a></div>
+    <p>It's free. The button opens the download page on GitHub, where you tap the file ending in .apk.</p>
+    <small>Needs Android 8.0 or newer, or Android 13 for YouTube Music. BPM.ai is a modified version of <a href="https://github.com/suryablaze02-byte/FireTheDJ">FireTheDJ</a> by Surya Vardhan, under the GNU GPL v3, and its <a href="https://github.com/handikits/BPM.ai">source code</a> is public. It isn't affiliated with YouTube, Google, Spotify or Apple.</small>
   </div>
   <div class="phones"><img src="img/bpm-now-playing.webp" width="540" height="1170" alt="BPM.ai playing a house track, with the next mix shown below the controls"><img src="img/bpm-mix.webp" width="540" height="1170" alt="The Mix tab in BPM.ai with a house set ready to start"></div>
 </section>
